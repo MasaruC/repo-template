@@ -1,0 +1,56 @@
+name: Reporte de Error (Bug)
+description: Reporta un fallo reproducible para que el equipo pueda diagnosticarlo y corregirlo.
+title: "fix: "
+labels: ["type:bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Descripción del problema
+      description: Explica de forma clara qué está fallando.
+      placeholder: Al ejecutar X ocurre Y en lugar de Z.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Pasos para reproducir
+      description: Enumera los pasos mínimos para reproducir el error.
+      placeholder: |
+        1. Ejecutar '...'
+        2. Ir a '...'
+        3. Observar el error '...'
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Comportamiento esperado
+      description: ¿Qué debería haber ocurrido?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Comportamiento actual / logs
+      description: Pega el mensaje de error, stack trace o evidencia relevante.
+    validations:
+      required: false
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Prioridad sugerida
+      options:
+        - priority:low
+        - priority:medium
+        - priority:high
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Entorno
+      description: Sistema operativo, versión del lenguaje/runtime, navegador, etc.
+      placeholder: Windows 11 / Python 3.14 / Chrome
+    validations:
+      required: false

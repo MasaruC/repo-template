@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Guía de Contribución (CONTRIBUTING.md)
+    url: ../blob/main/CONTRIBUTING.md
+    about: Consulta la metodología de ramas, commits y PRs antes de abrir un Issue.
+  - name: Guía del Tablero de GitHub Issues
+    url: ../blob/main/docs/GITHUB_BOARD_GUIDE.md
+    about: Revisa el significado de columnas, labels y flujo de trabajo del equipo.

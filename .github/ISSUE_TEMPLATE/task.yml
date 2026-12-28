@@ -1,0 +1,41 @@
+name: Tarea Técnica / Documentación
+description: Tareas de mantenimiento, refactorización, infraestructura, pruebas o documentación.
+title: "chore: "
+labels: ["type:task"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Objetivo de la tarea
+      description: Describe qué debe hacerse y por qué es necesario.
+    validations:
+      required: true
+  - type: textarea
+    id: definition_of_done
+    attributes:
+      label: Definición de Hecho (DoD)
+      description: Condiciones concretas para cerrar esta tarea.
+      placeholder: |
+        - [ ] Cambio implementado y probado
+        - [ ] Documentación actualizada
+        - [ ] PR revisado y fusionado en main
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencias o referencias
+      description: Enlaces a otros Issues, PRs o documentos relacionados.
+      placeholder: "Depende de #12"
+    validations:
+      required: false
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Prioridad sugerida
+      options:
+        - priority:low
+        - priority:medium
+        - priority:high
+    validations:
+      required: true

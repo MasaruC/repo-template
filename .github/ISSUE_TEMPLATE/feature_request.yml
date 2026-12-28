@@ -1,0 +1,40 @@
+name: Nueva Funcionalidad (Feature)
+description: Propón una funcionalidad nueva alineada con los objetivos del proyecto.
+title: "feat: "
+labels: ["type:feature"]
+body:
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objetivo / Historia de usuario
+      description: ¿Qué problema resuelve o qué valor aporta esta funcionalidad?
+      placeholder: Como [rol], quiero [acción] para [beneficio].
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance_criteria
+    attributes:
+      label: Criterios de aceptación
+      description: Lista verificable de condiciones para considerar completa la funcionalidad.
+      placeholder: |
+        - [ ] Dado ..., cuando ..., entonces ...
+        - [ ] Pruebas unitarias / de integración añadidas
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Alcance y no-alcance
+      description: Define qué incluye esta entrega y qué queda fuera explícitamente.
+    validations:
+      required: false
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Prioridad sugerida
+      options:
+        - priority:low
+        - priority:medium
+        - priority:high
+    validations:
+      required: true
